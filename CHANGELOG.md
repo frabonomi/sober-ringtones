@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.5.0](https://github.com/frabonomi/sober-ringtones/compare/v1.4.0...v1.5.0) (2026-11-30)
+
+
+### Features
+
+* add Simple Analytics text link to footer ([09b2d4d](https://github.com/frabonomi/sober-ringtones/commit/09b2d4d004b93dee9db0d1229ae09db8d49d5d83))
+
 ## [1.4.0](https://github.com/frabonomi/sober-ringtones/compare/v1.3.0...v1.4.0) (2026-11-19)
 
 
