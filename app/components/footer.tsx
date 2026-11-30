@@ -4,6 +4,7 @@ import Link from 'next/link';
 
 import GithubStarButton from './githubStarButton';
 import SharingButtons from './sharingButtons';
+import SimpleAnalyticsCredit from './simpleAnalyticsCredit';
 import Title from './title';
 
 export default function Footer() {
@@ -32,6 +33,9 @@ export default function Footer() {
           </a>{' '}
           license.
         </p>
+        <div className={styles.footer__analytics}>
+          <SimpleAnalyticsCredit />
+        </div>
         <p className={styles.footer__crossPromo}>
           Also by me:{' '}
           <a href="https://mowji.app/?utm_source=sober-ringtones&utm_medium=footer">Mowji</a>, a

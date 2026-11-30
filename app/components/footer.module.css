@@ -77,3 +77,9 @@
     }
   }
 }
+
+.footer__analytics {
+  color: var(--gray-alpha-200);
+  font-size: 0.8rem;
+  margin-bottom: 0.5rem;
+}
