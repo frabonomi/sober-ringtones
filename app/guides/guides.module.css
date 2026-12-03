@@ -122,3 +122,19 @@ li.guides__stepDone {
 .guides__imageContainerTop {
   padding-top: 0;
 }
+
+.guides__lastVerified {
+  align-items: center;
+  color: var(--gray-alpha-400);
+  display: flex;
+  font-size: 0.95rem;
+  gap: 0.4rem;
+  margin-top: 1.5rem;
+}
+
+.guides__lastVerifiedIcon {
+  color: var(--primary);
+  flex-shrink: 0;
+  height: 1.15rem;
+  width: 1.15rem;
+}
