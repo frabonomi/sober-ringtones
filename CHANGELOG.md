@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.6.0](https://github.com/frabonomi/sober-ringtones/compare/v1.5.0...v1.6.0) (2026-12-03)
+
+
+### Features
+
+* update ringtone guides for iOS 26 and Android 16 ([784f80f](https://github.com/frabonomi/sober-ringtones/commit/784f80f02d1a7d4e0ca4a2ff523f99ffca1b6c2a))
+
 ## [1.5.0](https://github.com/frabonomi/sober-ringtones/compare/v1.4.0...v1.5.0) (2026-11-30)
 
 
